@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Rhian Beduya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">Rhian<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li><li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page container">
+    <section class="page-heading"><p class="eyebrow"></p><h1>Contact <span>Me</span></h1></section>
+    <section class="contact-layout">
+      <div class="contact-card">
+        <p>I would be happy to connect, learn, and share ideas. You can reach me through the details below.</p>
+        <div class="contact-detail"><span>✉</span><div><small>EMAIL</small><strong>rhianbeduya7@gmail.com</strong></div></div>
+        <div class="contact-detail"><span>ⓕ</span><div><small>FACEBOOK</small><strong>Beduya Rhian</strong></div></div>
+        <div class="contact-detail"><span>⌖</span><div><small>LOCATION</small><strong>Danao City, Cebu, Philippines</strong></div></div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+        <label for="email">Your Email or Facebook account </label><input id="email" name="email" type="email" placeholder="Enter your email or fb account" required>
+        <label for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+        <button class="btn" type="submit">Send Message ♡</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="footer"><p>© <span id="year"></span> Rhian Beduya. Made with ♡</p></footer>
+</body>
+</html>
